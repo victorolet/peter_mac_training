@@ -1,10 +1,10 @@
 # Docs:https://pawsey.atlassian.net/wiki/spaces/US/pages/edit-v2/286097469
 
 # New session (auto-select node)
-ssh username@setonix-workflow.pawsey.org.au
+ssh volet@setonix-workflow.pawsey.org.au
 
 # Reconnect to specific node
-ssh username@setonix-07.pawsey.org.au
+ssh volet@setonix-07.pawsey.org.au
 
 # Screen
 module load screen/<version>
