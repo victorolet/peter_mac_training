@@ -7,11 +7,9 @@ ssh volet@setonix-workflow.pawsey.org.au
 ssh volet@setonix-07.pawsey.org.au
 
 # Screen
-module load screen/<version>
 screen -S my_workflow_session
 
 # Tmux
-module load tmux/<version>
 tmux new -s my_workflow_session
 
 cd /path/to/workflow
@@ -30,4 +28,11 @@ tmux:   Ctrl + B, then D
 screen -r my_workflow_session
 tmux attach -t my_workflow_session
 
+
+module load nextflow/25.04.6
+module load singularity/3.11.4-nompi
+cd $MYSCRATCH
+git clone --branch 1.0.0 https://github.com/nf-core/demo.git
+cd demo/
+nextflow run main.nf -profile test,pawsey_setonix --outdir nf
 
