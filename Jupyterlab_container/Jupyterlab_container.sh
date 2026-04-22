@@ -1,4 +1,5 @@
 #!/bin/bash -l
+# https://pawsey.atlassian.net/wiki/spaces/US/pages/51925942/How+to+Run+JupyterLab+via+Container
 # Allocate slurm resources, edit as necessary
 #SBATCH --account=pawsey0012
 # Here we request the appropriate partition for the system

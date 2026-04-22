@@ -1,4 +1,5 @@
 #!/bin/bash -l
+# https://pawsey.atlassian.net/wiki/spaces/US/pages/51925972/How+to+Run+RStudio
 # Allocate slurm resources, edit as necessary 
 #SBATCH --account=pawsey0012
 #SBATCH --ntasks=1 

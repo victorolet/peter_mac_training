@@ -1,4 +1,5 @@
 #!/bin/bash --login
+# https://pawsey.atlassian.net/wiki/spaces/US/pages/51931230/PyTorch
 #SBATCH --job-name=pytorch_singleGPU
 #SBATCH --partition=gpu
 #SBATCH --nodes=1              #1 node in this example 

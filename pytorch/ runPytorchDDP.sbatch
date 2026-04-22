@@ -1,4 +1,5 @@
 #!/bin/bash --login
+#https://pawsey.atlassian.net/wiki/spaces/US/pages/51931230/PyTorch
 #SBATCH --job-name=pytorch_multiGPU
 #SBATCH --partition=gpu-dev
 ##SBATCH --partition=gpu

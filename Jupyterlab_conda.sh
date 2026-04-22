@@ -1,4 +1,5 @@
 #!/bin/bash -l
+# https://pawsey.atlassian.net/wiki/spaces/US/pages/51928220/How+to+Run+JupyterLab+via+Conda
 # Allocate slurm resources, edit as necessary
 #SBATCH --account=your_pawsey_account
 #SBATCH --partition=work
