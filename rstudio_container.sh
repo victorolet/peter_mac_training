@@ -1,7 +1,8 @@
 #!/bin/bash -l
 # https://pawsey.atlassian.net/wiki/spaces/US/pages/51925972/How+to+Run+RStudio
 # Allocate slurm resources, edit as necessary 
-#SBATCH --account=pawsey0012
+##SBATCH --account=pawsey0012-gpu #IMPORTANT: use your own project and the -gpu suffix
+#SBATCH --reservation=--reservation=PeterMacInstituteTraining
 #SBATCH --ntasks=1 
 #SBATCH --nodes=1
 #SBATCH --cpus-per-task=1

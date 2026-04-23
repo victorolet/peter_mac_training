@@ -5,7 +5,8 @@
 #SBATCH --nodes=1              #1 node in this example 
 #SBATCH --gres=gpu:1          #1 GPUs (1 "allocation pack" in total for the job)
 #SBATCH --time=00:05:00
-#SBATCH --account=pawsey0012-gpu #IMPORTANT: use your own project and the -gpu suffix
+##SBATCH --account=pawsey0012-gpu #IMPORTANT: use your own project and the -gpu suffix
+#SBATCH --reservation=--reservation=PeterMacInstituteTraining
 
 #----
 #Loading Pytorch module from the default software stack:

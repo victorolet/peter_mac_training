@@ -1,7 +1,8 @@
 #!/bin/bash -l
 # https://pawsey.atlassian.net/wiki/spaces/US/pages/51928220/How+to+Run+JupyterLab+via+Conda
 # Allocate slurm resources, edit as necessary
-#SBATCH --account=your_pawsey_account
+##SBATCH --account=pawsey0012-gpu #IMPORTANT: use your own project and the -gpu suffix
+#SBATCH --reservation=--reservation=PeterMacInstituteTraining
 #SBATCH --partition=work
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=2
